@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   },
   description:
     "Professional project execution, field operations, manpower solutions, and project management services for government and private sector organizations.",
+    icons: {
+    icon: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({

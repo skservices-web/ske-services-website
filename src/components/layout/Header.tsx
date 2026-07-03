@@ -5,6 +5,7 @@ import Link from "next/link";
 import { navigation } from "@/data/navigation";
 import Container from "@/components/layout/Container";
 import Button from "@/components/ui/Button";
+import Image from "next/image";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -14,14 +15,14 @@ export default function Header() {
       <Container>
         <div className="flex h-20 items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex flex-col">
-            <span className="text-xl font-bold text-blue-800">
-              Shree Krishna
-            </span>
-            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-gray-500">
-              Services
-            </span>
-          </Link>
+          <div>
+            <img
+              src="/logo.svg"
+              alt="Shri Krishna Enterprises Logo"
+              width={160}
+              height={60}
+            />
+          </div>
 
           {/* Desktop Navigation */}
           <nav className="hidden items-center gap-7 lg:flex">
